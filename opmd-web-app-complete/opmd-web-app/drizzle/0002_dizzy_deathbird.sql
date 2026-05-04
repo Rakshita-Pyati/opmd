@@ -1,0 +1,1 @@
+ALTER TABLE `predictions` MODIFY COLUMN `allProbabilities` longtext NOT NULL;

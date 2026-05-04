@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1776920074045,
+      "tag": "0000_elite_frog_thor",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1776920524373,
+      "tag": "0001_cooing_rick_jones",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1777177051098,
+      "tag": "0002_dizzy_deathbird",
+      "breakpoints": true
+    }
+  ]
+}
